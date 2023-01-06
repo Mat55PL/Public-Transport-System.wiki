@@ -1,4 +1,4 @@
-Poniższy kod reprezentuje kontroler dla systemu zarządzania liniami autobusowymi. Zawiera on kilka metod HTTP, takich jak GET, POST, DELETE i PUT, które odpowiadają odpowiednio za pobieranie, dodawanie, aktualizowanie i usuwanie danych linii autobusowych.
+LineController reprezentuje kontroler dla systemu zarządzania liniami autobusowymi. Zawiera on kilka metod HTTP, takich jak GET, POST, DELETE i PUT, które odpowiadają odpowiednio za pobieranie, dodawanie, aktualizowanie i usuwanie danych linii autobusowych.
 
 Metoda GET z adresem "**GetLines**" pozwala na pobranie informacji o liniach autobusowych za pomocą przekazania identyfikatora. Zwraca ona listę obiektów typu "Line".
 
